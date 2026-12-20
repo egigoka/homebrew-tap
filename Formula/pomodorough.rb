@@ -3,8 +3,8 @@ class Pomodorough < Formula
 
   desc "Local-first Pomodoro timer with desktop, CLI, and TUI clients"
   homepage "https://github.com/Pomodoro-Everywhere/pomodorough-desktop"
-  url "https://github.com/Pomodoro-Everywhere/pomodorough-desktop/releases/download/v0.61.0/pomodorough_linux-0.61.0.tar.gz"
-  sha256 "efba057b4a958485e739d36fbb6ae05471124d6881efac3ae3f46d1a585ccd7b"
+  url "https://github.com/Pomodoro-Everywhere/pomodorough-desktop/releases/download/v0.63.1/pomodorough_linux-0.63.1.tar.gz"
+  sha256 "986a20ae7bbf6c9b3bf3ee30c09ef575d921f935bd870f6b9d18addfb1598c4c"
   license "GPL-3.0-or-later"
 
   depends_on "pyside"
